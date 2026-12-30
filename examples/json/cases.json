@@ -1,0 +1,26 @@
+{
+  "id": "json",
+  "suffix": "json",
+  "cases": [
+    [
+      "Adjacent integers",
+      "[9007199254740992, 9007199254740993]",
+      "[9007199254740992,9007199254740993]"
+    ],
+    [
+      "Quoted identifier",
+      "{ \"sku\": \"00017\", \"qty\": 17 }",
+      "{\"sku\":\"00017\",\"qty\":17}"
+    ],
+    [
+      "Decimal scale",
+      "{ \"total\": 123456789.1234567890 }",
+      "{\"total\":123456789.1234567890}"
+    ],
+    [
+      "Whitespace inside text",
+      "[ \"two  spaces\", \"line\\nbreak\" ]",
+      "[\"two  spaces\",\"line\\nbreak\"]"
+    ]
+  ]
+}

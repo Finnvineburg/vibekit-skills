@@ -1,0 +1,31 @@
+{
+  "id": "csv",
+  "suffix": "csv",
+  "cases": [
+    [
+      "Leading zeros",
+      "zip,city\n02108,Boston",
+      "zip,city\n02108,Boston"
+    ],
+    [
+      "Embedded comma",
+      "id,name\n1,\"Lee, Jo\"",
+      "id,name\n1,\"Lee, Jo\""
+    ],
+    [
+      "Escaped quote",
+      "id,item\n1,\"12\"\" ruler\"",
+      "id,item\n1,\"12\"\" ruler\""
+    ],
+    [
+      "Embedded newline",
+      "id,note\n1,\"Front door\nRing bell\"",
+      "id,note\n1,\"Front door\nRing bell\""
+    ],
+    [
+      "Empty final cell",
+      "id,role\n007,",
+      "id,role\n007,"
+    ]
+  ]
+}

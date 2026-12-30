@@ -1,0 +1,36 @@
+{
+  "id": "tokens",
+  "suffix": "txt",
+  "cases": [
+    [
+      "Punctuation",
+      "Hello, world!",
+      "4 / 4"
+    ],
+    [
+      "Japanese greeting",
+      "こんにちは、世界！",
+      "4 / 6"
+    ],
+    [
+      "Mixed scripts",
+      "漢字とかな",
+      "4 / 6"
+    ],
+    [
+      "Emoji",
+      "🐝🚀",
+      "4 / 6"
+    ],
+    [
+      "JSON",
+      "{\"id\":\"007\",\"amount\":42}",
+      "9 / 9"
+    ],
+    [
+      "JavaScript",
+      "const id = 42;",
+      "6 / 6"
+    ]
+  ]
+}

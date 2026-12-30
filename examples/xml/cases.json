@@ -1,0 +1,31 @@
+{
+  "id": "xml",
+  "suffix": "xml",
+  "cases": [
+    [
+      "Inline spacing",
+      "<p>Hello <b>Ada</b> Lee</p>",
+      "<p>Hello <b>Ada</b> Lee</p>"
+    ],
+    [
+      "Significant gap",
+      "<p><b>Ada</b> <b>Lee</b></p>",
+      "<p><b>Ada</b> <b>Lee</b></p>"
+    ],
+    [
+      "Preserved code",
+      "<code xml:space=\"preserve\">  x  y </code>",
+      "<code xml:space=\"preserve\">  x  y </code>"
+    ],
+    [
+      "CDATA",
+      "<p><![CDATA[a  < b]]></p>",
+      "<p><![CDATA[a  < b]]></p>"
+    ],
+    [
+      "Element indentation",
+      "<root><id>7</id></root>",
+      "<root>\n  <id>7</id>\n</root>"
+    ]
+  ]
+}
