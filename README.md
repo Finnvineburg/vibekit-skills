@@ -2,6 +2,10 @@
 
 [VibeKit](https://runvibekit.com/) pairs 76 browser tools with project skills for Codex and Claude Code. Each skill includes a worked example, expected result and verification steps.
 
+Skills and code are [MIT licensed](LICENSE). Original data and charts use [CC BY 4.0](DATA-LICENSE.md). Third-party terms remain in effect.
+
+For more examples, see the [fixture library](https://github.com/Finnvineburg/vibekit-test-data), [benchmark runner](https://github.com/Finnvineburg/vibekit-benchmarks) and [JSON precision checks](https://github.com/Finnvineburg/vibekit-json-precision).
+
 ## Install one skill
 
 From your project, review the [JSON comparison skill](skills/json-compare/SKILL.md) and back up any local changes before installing.
